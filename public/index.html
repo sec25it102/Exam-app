@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Online Exam Portal</title>
+<style>
+:root{--ink:#14213d;--blue:#2546d8;--bg:#eef1f8;--red:#c62839;--green:#137a4b}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+header{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;background:var(--ink);color:#fff;padding:14px 24px}
+main{max-width:960px;margin:32px auto;padding:0 16px}
+button{font:inherit;padding:10px 16px;border:0;border-radius:8px;background:var(--blue);color:#fff;cursor:pointer}
+button:disabled{opacity:.45;cursor:default}button.alt{background:#dbe1f5;color:var(--ink)}
+input,select,textarea{display:block;width:100%;font:inherit;padding:11px;margin:10px 0;border:1px solid #bbc3da;border-radius:8px;background:#fff}
+textarea{min-height:80px;resize:vertical}
+.row{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+.box{background:#fff;border-radius:14px;padding:24px;margin-bottom:16px}.login{max-width:380px;margin:8vh auto}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+label{display:block;border:2px solid #dbe1f5;border-radius:10px;padding:14px;margin:10px 0;cursor:pointer}
+label:has(:checked){border-color:var(--blue);background:#eef1ff}label input{display:inline;width:auto;margin:0 10px 0 0}
+.pal button{width:42px;margin:0 6px 6px 0}.pal .done{background:var(--green)}.pal .now{outline:3px solid var(--ink)}
+#timer{font-size:28px;font-variant-numeric:tabular-nums}.low{color:#ff8b94}
+table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:10px;border-bottom:1px solid #dbe1f5;vertical-align:top}
+.scroll{overflow-x:auto}#msg{color:var(--red)}.ok{color:var(--green)}small{color:#506080}
+.stats{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));margin-bottom:16px}
+.stat{background:#fff;border-radius:14px;padding:18px}.stat b{display:block;font-size:26px;margin-top:4px}
+.bar{height:8px;background:#dbe1f5;border-radius:99px;overflow:hidden;margin-top:6px;min-width:80px}
+.bar i{display:block;height:100%;background:var(--blue)}.bar.pass i{background:var(--green)}.bar.fail i{background:var(--red)}
+.inline{display:inline-block;width:auto;margin:0 6px 0 0;padding:8px 10px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px}
+</style></head>
+<body><div id="app"></div><script src="app.js"></script></body></html>
